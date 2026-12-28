@@ -6,7 +6,7 @@ Currently working as a **Software Developer at SchoolKnot** in Hyderabad, buildi
 - 🔭 **Working on:** Accounts (finance), Day Care, and Sports modules with interactive Chart.js visualizations and REST API integrations
 - 🌱 **Tech Stack:** Angular 15, React.js, TypeScript, JavaScript (ES6+), NgRx, RxJS, Node.js, Express.js, MongoDB, MySQL
 - 💡 **Problem Solving:** 100+ DSA problems solved on LeetCode & GeeksforGeeks
-- 🌐 **Portfolio & Reach me:** [utkarshtripathi45.vercel.app] • [LinkedIn](https://linkedin.com/in/utkarsh-tripathi45) • utkarshtripathi264@gmail.com
+- 🌐 **Portfolio & Reach me:** [Portfolio](https://utkarshtripathi45.vercel.app) • [LinkedIn](https://linkedin.com/in/utkarsh-tripathi45) • utkarshtripathi264@gmail.com
 
 ---
 
