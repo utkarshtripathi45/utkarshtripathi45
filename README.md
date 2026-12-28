@@ -1,26 +1,25 @@
 ### Hi there, I'm Utkarsh Tripathi 👋
 
 **Software Developer (Frontend & Full Stack)** | **2026 B.Tech CSE Graduate**  
-Currently working as a **Software Developer Intern at SchoolKnot**, building production dashboard features and workflows with **Angular 15, TypeScript, and RxJS**.
+Currently working as a **Software Developer at SchoolKnot** in Hyderabad, building enterprise school management SaaS modules and data-driven dashboards with **Angular 15, TypeScript, Boostrap, and RxJS**.
 
-- 🔭 **Working on:** Enterprise ticketing & management modules using Angular 15 and REST APIs
-- 🌱 **Tech Stack:** Angular 15, React.js, TypeScript, JavaScript (ES6+), Node.js, Express.js, MongoDB, MySQL
+- 🔭 **Working on:** Accounts (finance), Day Care, and Sports modules with interactive Chart.js visualizations and REST API integrations
+- 🌱 **Tech Stack:** Angular 15, React.js, TypeScript, JavaScript (ES6+), NgRx, RxJS, Node.js, Express.js, MongoDB, MySQL
 - 💡 **Problem Solving:** 100+ DSA problems solved on LeetCode & GeeksforGeeks
-- 📫 **Reach me:** [LinkedIn](https://linkedin.com) • utkarshtripathi264@gmail.com
+- 🌐 **Portfolio & Reach me:** [utkarshtripathi45.vercel.app] • [LinkedIn](https://linkedin.com/in/utkarsh-tripathi45) • utkarshtripathi264@gmail.com
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Frontend:** `Angular 15` `React.js` `TypeScript` `JavaScript (ES6+)` `RxJS` `Redux Toolkit` `Tailwind CSS` `Bootstrap`  
-**Backend & Auth:** `Node.js` `Express.js` `REST APIs` `Socket.io` `JWT` `Clerk` `RBAC`  
-**Databases & Cloud:** `MongoDB` `Mongoose` `MySQL` `Vercel` `Render` `Git` `Postman`
+**Frontend:** `Angular 15` `React.js` `TypeScript` `JavaScript (ES6+)` `NgRx` `RxJS` `Redux Toolkit` `Chart.js` `Tailwind CSS` `Bootstrap`  
+**Backend & Auth:** `Node.js` `Express.js` `REST APIs` `Socket.io` `JWT` `Clerk` `RBAC` `Multer`  
+**Databases & Cloud:** `MongoDB` `Mongoose` `MySQL` `MongoDB Atlas` `Vercel` `Render` `Netlify` `Git` `CI/CD` `Postman`
 
 ---
 
 ### 🚀 Featured Projects
 
-- **[AI Interview Prep](https://github.com)** — Full-stack ATS resume analyzer & mock interview platform with real-time Socket.io feedback and JWT auth ([Live Demo](https://vercel.app))
-- **[Hostel-Mate](https://github.com)** — Role-based hostel management portal (Student/Admin) secured with JWT, bcrypt, and 15+ REST APIs ([Live Demo](https://vercel.app))
-- **[Medicare-MERN](https://github.com)** — Multi-role healthcare platform (Admin, Doctor, Staff, Patient) with Clerk auth and 20+ REST APIs
-- **[Angular 15 Student Management Portal](https://github.com)** — Responsive student registration & profile portal built with Angular 15 Reactive Forms and Bootstrap 5
+- **[Hostel Portal (Hostel-Mate)](https://github.com/utkarshtripathi45/Hostel-Mate)** — Full-stack hostel management system with role-based dashboards (Student, Admin), secured with JWT, bcrypt, RBAC, and 15+ REST APIs ([Live Demo](https://utkarshostel.vercel.app))
+- **[AI Interview Prep](https://github.com/utkarshtripathi45/AI-Interview-Prep)** — Full-stack AI resume analyzer & mock interview platform featuring real-time Socket.io feedback, ATS keyword scoring, Multer PDF uploads, and 11+ REST APIs ([Live Demo](https://utkarshprep.vercel.app))
+- **[Hospital Management System (Medicare-MERN)](https://github.com/utkarshtripathi45/Medicare-MERN)** — Role-based healthcare platform for 4 user types (Admin, Doctor, Staff, Patient) with Clerk auth and 20+ REST APIs
