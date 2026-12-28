@@ -1,7 +1,7 @@
 ### Hi there, I'm Utkarsh Tripathi 👋
 
 **Software Developer (Frontend & Full Stack)** | **2026 B.Tech CSE Graduate**  
-Currently working as a **Software Developer at SchoolKnot** in Hyderabad, building enterprise school management SaaS modules and data-driven dashboards with **Angular 15, TypeScript, Boostrap, and RxJS**.
+Currently working as a **Software Developer at Schoolknot** in Hyderabad, building enterprise school management SaaS modules and data-driven dynamic dashboards with **Angular 15, TypeScript, Boostrap, and RxJS**.
 
 - 🔭 **Working on:** Accounts (finance), Day Care, and Sports modules with interactive Chart.js visualizations and REST API integrations
 - 🌱 **Tech Stack:** Angular 15, React.js, TypeScript, JavaScript (ES6+), NgRx, RxJS, Node.js, Express.js, MongoDB, MySQL
